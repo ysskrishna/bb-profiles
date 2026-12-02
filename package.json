@@ -28,7 +28,8 @@
     "skills": ["skills"]
   },
   "bbMarketplace": {
-    "category": "agents-and-providers"
+    "category": "agents-and-providers",
+    "screenshots": ["./docs/screenshots/marketplace-overview.png"]
   },
   "keywords": ["bb-plugin", "profiles", "models", "model-picker", "providers", "default-model", "custom-models"],
   "files": [
