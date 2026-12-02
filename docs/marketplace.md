@@ -32,5 +32,6 @@ The category is set in `package.json` as `bbMarketplace.category`
 `bbMarketplace` is an error. The listing id is `bb-profiles`, the package name without a
 scope and without a `bb-plugin-` prefix.
 
-v0.1.0 does not build from a git install. A host that supports a newer release installs
-that one; v0.1.0 matters only if nothing newer is compatible.
+The listing range `>=0.1.0` includes v0.1.0, which does not build from a git install. A host
+that supports a newer release installs that one; v0.1.0 matters only if nothing newer is
+compatible.
