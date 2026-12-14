@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.3]
+
+### Added
+
+- CI runs the e2e smoke test on the oldest BB version that `engines.bb` allows.
+
 ### Changed
 
 - The marketplace listing guide now describes self-publishing from releases; the registry pull request and range-bump steps were removed.
