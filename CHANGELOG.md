@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-22
+
 ### Added
 
 - Add Context7 and DeepWiki documentation badges to the README.
