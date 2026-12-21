@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- Add Context7 and DeepWiki documentation badges to the README.
+
 ## [0.1.3]
 
 ### Added
