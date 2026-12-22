@@ -4,15 +4,7 @@
   "public_key": "pk_VesXVq9WjBT8ecKU9XIZz",
   "projectTitle": "BB Profiles",
   "description": "Choose which providers and models appear in the BB model picker for each project, and the default model new threads start on.",
-  "excludeFolders": [
-    "archive",
-    "archived",
-    "old",
-    "deprecated",
-    "legacy",
-    "tests",
-    ".github"
-  ],
+  "excludeFolders": ["archive", "archived", "old", "deprecated", "legacy", "tests", ".github"],
   "excludeFiles": [
     "CHANGELOG.md",
     "changelog.md",
